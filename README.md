@@ -4,7 +4,7 @@ Router 是一个通过外部 JSON 配置的 Rust 模型路由服务，提供 Tau
 
 支持 Claude Code 使用的 Messages、Codex 使用的 Responses，以及 Chat Completions 接口。语音转写页面和 `spt` 命令支持音频转写、图片 OCR、任务进度、取消和结果导出。普通 API、模型、供应商和命令配置修改后直接生效；增加新的协议处理能力时需要修改 Rust。
 
-当前桌面安装包适用于 **Apple Silicon、macOS 14 及以上**，项目采用 [MIT 许可证](LICENSE)。
+当前桌面安装包适用于 **Apple Silicon、macOS 14 及以上**，项目采用 [MITNC-1.0 许可证](LICENSE)。
 
 v0.7.0 提供首次接入引导、应用组件更新和 Claude 主备账号管理。
 
@@ -362,4 +362,4 @@ API Key 写入独立凭据文件，配置保存引用；标准 OAuth 登录和�
 
 [配置与开发参考](docs/reference.md) 包含完整源码构建步骤、仅命令行安装、运行时 JSON 字段和适配程序说明。Release 同时提供 SPT worker 的配套源码与第三方许可材料；桌面包使用者可直接安装应用。
 
-Router 采用 [MIT License](LICENSE)，允许商业使用、修改、再分发和闭源使用，分发时须保留版权与许可声明。第三方依赖遵循各自许可证。
+本仓库原创内容采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。此前版本已授予的 MIT 权利继续有效；第三方材料及依赖沿用各自的许可证。

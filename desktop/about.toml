@@ -4,3 +4,20 @@ accepted = [
   "0BSD", "MIT-0", "Unlicense", "BSL-1.0", "Apache-2.0 WITH LLVM-exception"
 ]
 targets = ["aarch64-apple-darwin"]
+
+# The two first-party app crates use the root project license. Dependency policy above is unchanged.
+[router]
+accepted = ["LicenseRef-MITNC-1.0"]
+[router.clarify]
+license = "LicenseRef-MITNC-1.0"
+[[router.clarify.files]]
+path = "../LICENSE"
+checksum = "ce2cbf8aafe0b0966c05596ec7f1239017034eaa4112d5fc236f9ae75765440f"
+
+[router-desktop]
+accepted = ["LicenseRef-MITNC-1.0"]
+[router-desktop.clarify]
+license = "LicenseRef-MITNC-1.0"
+[[router-desktop.clarify.files]]
+path = "../../LICENSE"
+checksum = "ce2cbf8aafe0b0966c05596ec7f1239017034eaa4112d5fc236f9ae75765440f"

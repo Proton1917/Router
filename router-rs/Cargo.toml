@@ -2,7 +2,7 @@
 name = "router"
 version = "0.7.0"
 edition = "2024"
-license = "MIT"
+license-file = "../LICENSE"
 
 [dependencies]
 anyhow = "1.0"

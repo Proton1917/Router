@@ -2,7 +2,7 @@
 name = "router-desktop"
 version = "0.7.0"
 edition = "2024"
-license = "MIT"
+license-file = "../../LICENSE"
 
 [build-dependencies]
 tauri-build = { version = "2.6", features = [] }
